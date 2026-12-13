@@ -5,6 +5,12 @@
 An interactive voice-and-text assistant built with a Streamlit UI and FastAPI backend. It can use Hugging Face speech recognition, an OpenRouter or NVIDIA language model, and gTTS speech synthesis.
 **Live link:** [https://saragadamkalyan-realtime-multimodal-frontend.hf.space/](https://saragadamkalyan-realtime-multimodal-frontend.hf.space/)
 
+## Hosted interface preview
+
+This capture shows the idle audio-upload interface before any media is submitted; it is not an inference result. Processing requires the configured speech and model services described below.
+
+![Multimodal voice assistant idle interface before audio upload](docs/screenshots/multimodal-assistant-idle-ui.webp)
+
 ## Overview
 
 The current implementation accepts text or an uploaded audio file, optionally transcribes audio, sends the resulting prompt to a configured language model, and can return generated speech. Requests use a synchronous request/response flow; token streaming and retrieval are not implemented in the current pipeline.
