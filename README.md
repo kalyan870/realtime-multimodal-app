@@ -5,6 +5,8 @@
 An interactive voice-and-text assistant built with a Streamlit UI and FastAPI backend. It can use Hugging Face speech recognition, an OpenRouter or NVIDIA language model, and gTTS speech synthesis.
 **Live link:** [https://saragadamkalyan-realtime-multimodal-frontend.hf.space/](https://saragadamkalyan-realtime-multimodal-frontend.hf.space/)
 
+> **Hosted demo status (checked 24 Dec 2026):** The configured Hugging Face URL currently returns 404. The repository’s local UI screenshot and architecture notes remain available below; the hosted app is not currently reachable.
+
 ## Hosted interface preview
 
 This capture shows the idle audio-upload interface before any media is submitted; it is not an inference result. Processing requires the configured speech and model services described below.
