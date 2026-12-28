@@ -8,7 +8,7 @@
 <!-- live-demo:end -->
 
 
-[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2Frealtime-multimodal-app-181717?style=flat-square&logo=github)](https://github.com/kalyan870/realtime-multimodal-app) [![Primary language](https://img.shields.io/badge/Primary%20language-Dockerfile-2563eb?style=flat-square)](https://github.com/kalyan870/realtime-multimodal-app) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://saragadamkalyan-realtime-multimodal-frontend.hf.space/)
+[![GitHub repository](https://img.shields.io/static/v1?label=GitHub&message=kalyan870%2Frealtime-multimodal-app&color=181717&style=flat-square&logo=github)](https://github.com/kalyan870/realtime-multimodal-app) [![Primary language](https://img.shields.io/badge/Primary%20language-Dockerfile-2563eb?style=flat-square)](https://github.com/kalyan870/realtime-multimodal-app) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://saragadamkalyan-realtime-multimodal-frontend.hf.space/)
 
 An interactive voice-and-text assistant built with a Streamlit UI and FastAPI backend. It can use Hugging Face speech recognition, an OpenRouter or NVIDIA language model, and gTTS speech synthesis.
 **Live link:** [https://saragadamkalyan-realtime-multimodal-frontend.hf.space/](https://saragadamkalyan-realtime-multimodal-frontend.hf.space/)
